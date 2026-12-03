@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.11.4](https://github.com/khipu/cordova-khipu/compare/2.11.3...2.11.4) (2026-12-03)
+
+### Bug Fixes
+
+* **android:** take 2.30.0 from Maven Central and drop the Nexus repository ([704a3d6](https://github.com/khipu/cordova-khipu/commit/704a3d6eb82f4aeee58aa8bcb264502d9e73cffa))
+
 ## [2.11.3](https://github.com/khipu/cordova-khipu/compare/2.11.2...2.11.3) (2026-10-01)
 
 The Android SDK moves to `khipu-client-android` 2.28.7, which ships its own R8 rules. Nothing
