@@ -2,6 +2,20 @@
 
 ## [2.11.4](https://github.com/khipu/cordova-khipu/compare/2.11.3...2.11.4) (2026-12-03)
 
+The Android SDK moves to `khipu-client-android` 2.30.0, the first release on Maven Central.
+Nothing changes in the plugin's API or in what your callbacks receive.
+
+- **Your Android build no longer needs Khipu's own Maven repository.** Up to 2.11.3 the
+  plugin added `https://dev.khipu.com/nexus/content/repositories/khenshin` to your app's
+  build, because older SDK releases are only there. From this version everything resolves
+  from Google's Maven repository and Maven Central. If your CI allow-lists `dev.khipu.com`
+  only for this plugin, you can drop it once you are on 2.11.4.
+- 2.30.0 is the same code as 2.28.7: the same classes and public API, the same manifest and
+  the same R8 rules. The only difference is the version number the SDK reports.
+- If your app forces an older SDK version on its own, for example through a Gradle
+  `resolutionStrategy`, that version is only in Khipu's repository, and you have to declare
+  that repository in your app's build yourself.
+
 ### Bug Fixes
 
 * **android:** take 2.30.0 from Maven Central and drop the Nexus repository ([704a3d6](https://github.com/khipu/cordova-khipu/commit/704a3d6eb82f4aeee58aa8bcb264502d9e73cffa))
