@@ -3,10 +3,13 @@ repositories {
     // jcenter() has been dead since 2022. The plugin worked because the
     // cordova-android template declares mavenCentral() in the root, not
     // because jcenter actually served anything.
+    //
+    // The SDK is on Maven Central from 2.30.0. Up to 2.28.7 it was only in
+    // Khipu's Nexus, which is why earlier releases of this plugin declared
+    // that repository here as well.
     mavenCentral()
-    maven { url 'https://dev.khipu.com/nexus/content/repositories/khenshin' }
 }
 
 dependencies {
-    implementation 'com.khipu:khipu-client-android:2.28.7'
+    implementation 'com.khipu:khipu-client-android:2.30.0'
 }
