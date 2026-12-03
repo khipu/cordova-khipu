@@ -206,14 +206,19 @@ majors below its default.
 
 ### Network access in CI
 
-The plugin adds a Maven repository of its own, in addition to Google and Maven Central:
+The Khipu Android SDK comes from Maven Central, like the rest of the plugin's
+dependencies. A CI that can reach Google's Maven repository and Maven Central needs
+nothing else.
+
+Plugin versions up to 2.11.3 pin an SDK that is only in Khipu's own Maven repository,
+and add that repository to your build:
 
 ```
 https://dev.khipu.com/nexus/content/repositories/khenshin
 ```
 
-On a development machine you will not notice it, but if your CI runs behind a proxy or
-with an allow-list of hosts, that domain has to be enabled or the build fails resolving
+If you stay on one of those versions and your CI runs behind a proxy or with an
+allow-list of hosts, that domain has to be enabled or the build fails resolving
 dependencies.
 
 ### Permissions this plugin adds to your app

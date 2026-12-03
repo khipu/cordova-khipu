@@ -1,6 +1,6 @@
-// The Khipu SDK lives in Khipu's own Nexus, so the repository has to be
-// declared here as well as in src/android/khipu.gradle: this project resolves
-// the SDK on its own, outside any Cordova app.
+// This project resolves the SDK on its own, outside any Cordova app, so it
+// declares the same repositories as src/android/khipu.gradle. The SDK is on
+// Maven Central from 2.30.0; Khipu's Nexus is no longer needed.
 pluginManagement {
     repositories {
         google()
@@ -13,7 +13,6 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://dev.khipu.com/nexus/content/repositories/khenshin' }
     }
 }
 
