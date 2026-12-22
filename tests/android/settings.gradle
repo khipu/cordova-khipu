@@ -1,6 +1,7 @@
 // This project resolves the SDK on its own, outside any Cordova app, so it
 // declares the same repositories as src/android/khipu.gradle. The SDK is on
-// Maven Central from 2.30.0; Khipu's Nexus is no longer needed.
+// Maven Central from 2.30.0, and from 2.30.1 only there, so Khipu's Nexus is
+// not declared.
 pluginManagement {
     repositories {
         google()
