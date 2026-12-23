@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.11.5](https://github.com/khipu/cordova-khipu/compare/2.11.4...2.11.5) (2026-12-23)
+
+### Bug Fixes
+
+* **android:** take khipu-client-android 2.30.1 ([daa8322](https://github.com/khipu/cordova-khipu/commit/daa83223ab5cfe325094d411f5faa5307ab80e48))
+
 ## [2.11.4](https://github.com/khipu/cordova-khipu/compare/2.11.3...2.11.4) (2026-12-03)
 
 The Android SDK moves to `khipu-client-android` 2.30.0, the first release on Maven Central.
